@@ -1,0 +1,51 @@
+.add-to-watchlist {
+  display: flex;
+  flex-direction: column;
+  gap: 0.4rem;
+}
+
+.add-to-watchlist__label {
+  color: var(--text-muted);
+  font-size: 0.72rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+
+.add-to-watchlist__row {
+  display: flex;
+  gap: 0.5rem;
+}
+
+.add-to-watchlist__input {
+  flex: 1;
+  padding: 0.45rem 0.8rem;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  background: var(--bg);
+  color: var(--text);
+  font: inherit;
+  font-size: 0.9rem;
+}
+
+.add-to-watchlist__input:focus {
+  outline: 2px solid var(--accent);
+  outline-offset: 1px;
+}
+
+.add-to-watchlist__button {
+  padding: 0.45rem 1rem;
+  border: none;
+  border-radius: 8px;
+  background: var(--accent);
+  color: var(--accent-contrast);
+  font: inherit;
+  font-size: 0.85rem;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.add-to-watchlist__button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}

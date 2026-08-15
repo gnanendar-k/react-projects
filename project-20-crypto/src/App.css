@@ -1,0 +1,42 @@
+.app {
+  min-height: 100svh;
+  display: flex;
+  flex-direction: column;
+}
+
+.app__main {
+  flex: 1;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 20rem;
+  gap: 1.25rem;
+  align-items: start;
+  padding: 1.25rem 1.5rem;
+  max-width: 82rem;
+  width: 100%;
+  margin: 0 auto;
+}
+
+.app__left {
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+  min-width: 0;
+}
+
+.app__right {
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+}
+
+.app__status {
+  margin: 2rem 0;
+  color: var(--text-muted);
+  text-align: center;
+}
+
+@media (max-width: 56rem) {
+  .app__main {
+    grid-template-columns: 1fr;
+  }
+}

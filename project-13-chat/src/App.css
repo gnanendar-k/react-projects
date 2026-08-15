@@ -1,0 +1,23 @@
+.app {
+  display: flex;
+  height: 100svh;
+}
+
+.app__main {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+}
+
+@media (max-width: 52rem) {
+  .app {
+    flex-direction: column;
+  }
+
+  .sidebar {
+    flex: none;
+    max-height: 40svh;
+    border-right: none;
+    border-bottom: 1px solid var(--border);
+  }
+}

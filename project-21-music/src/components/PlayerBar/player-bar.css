@@ -1,0 +1,149 @@
+.player-bar {
+  flex: none;
+  display: grid;
+  grid-template-columns: minmax(12rem, 1fr) minmax(20rem, 2fr) minmax(10rem, 1fr);
+  align-items: center;
+  gap: 1rem;
+  padding: 0.7rem 1.25rem;
+  border-top: 1px solid var(--border);
+  background: var(--surface);
+}
+
+.player-bar__now {
+  display: flex;
+  align-items: center;
+  gap: 0.7rem;
+  min-width: 0;
+}
+
+.player-bar__cover {
+  width: 2.6rem;
+  height: 2.6rem;
+  border-radius: 8px;
+  flex: none;
+}
+
+.player-bar__meta {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+}
+
+.player-bar__title {
+  font-weight: 800;
+  font-size: 0.88rem;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.player-bar__artist {
+  color: var(--text-muted);
+  font-size: 0.78rem;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.player-bar__placeholder {
+  color: var(--text-muted);
+  font-size: 0.85rem;
+}
+
+.player-bar__center {
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+}
+
+.player-bar__controls {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.4rem;
+}
+
+.player-bar__play {
+  display: grid;
+  place-items: center;
+  width: 2.4rem;
+  height: 2.4rem;
+  border: none;
+  border-radius: 50%;
+  background: var(--accent);
+  color: var(--accent-contrast);
+  font-size: 0.95rem;
+  cursor: pointer;
+}
+
+.player-bar__play:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.player-bar__btn {
+  padding: 0.3rem 0.45rem;
+  border: none;
+  background: transparent;
+  color: var(--text-muted);
+  font-size: 0.95rem;
+  cursor: pointer;
+}
+
+.player-bar__btn:hover {
+  color: var(--text);
+}
+
+.player-bar__toggle {
+  padding: 0.3rem 0.45rem;
+  border: none;
+  background: transparent;
+  color: var(--text-muted);
+  font-size: 0.95rem;
+  cursor: pointer;
+}
+
+.player-bar__toggle--on {
+  color: var(--accent);
+}
+
+.player-bar__seek {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+}
+
+.player-bar__time {
+  color: var(--text-muted);
+  font-size: 0.72rem;
+  font-variant-numeric: tabular-nums;
+  min-width: 2.4rem;
+  text-align: center;
+}
+
+.player-bar input[type='range'] {
+  flex: 1;
+  accent-color: var(--accent);
+  cursor: pointer;
+}
+
+.player-bar__volume {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  justify-content: flex-end;
+}
+
+.player-bar__volume input[type='range'] {
+  max-width: 7rem;
+}
+
+@media (max-width: 52rem) {
+  .player-bar {
+    grid-template-columns: 1fr;
+  }
+
+  .player-bar__volume {
+    justify-content: flex-start;
+  }
+}

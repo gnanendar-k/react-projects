@@ -1,0 +1,55 @@
+.movie-app {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  width: min(62rem, 94vw);
+  margin: 0 auto;
+  padding: 2rem 1rem;
+}
+
+.movie-app__title {
+  margin: 0;
+  font-size: 1.5rem;
+}
+
+.movie-app__hint {
+  margin: 0;
+  padding: 2rem;
+  border: 1px dashed var(--border);
+  border-radius: 10px;
+  text-align: center;
+  color: var(--text-muted);
+  font-size: 0.9rem;
+}
+
+.movie-app__error {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  padding: 1.25rem;
+  border: 1px solid var(--danger);
+  border-radius: 10px;
+  background: var(--surface);
+}
+
+.movie-app__error p {
+  margin: 0;
+  color: var(--danger);
+}
+
+.movie-app__error button {
+  flex-shrink: 0;
+  padding: 0.5rem 1rem;
+  border: 1px solid var(--danger);
+  border-radius: 8px;
+  background: transparent;
+  color: var(--danger);
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.movie-app__error button:hover {
+  background: var(--danger);
+  color: #fff;
+}

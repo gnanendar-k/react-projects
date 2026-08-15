@@ -1,0 +1,43 @@
+.skills h2 {
+  margin: 0;
+  font-size: 1.1rem;
+  letter-spacing: 0.03em;
+  text-transform: uppercase;
+  color: var(--text-muted);
+}
+
+.skills__list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  margin: 1rem 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.skill {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.5rem 0.9rem;
+  border: 1px solid var(--border);
+  border-radius: 999px;
+  background: var(--surface);
+}
+
+.skill__level {
+  font-size: 0.75rem;
+  text-transform: capitalize;
+}
+
+.skill__level--advanced {
+  color: #16a34a;
+}
+
+.skill__level--intermediate {
+  color: #d97706;
+}
+
+.skill__level--beginner {
+  color: #dc2626;
+}

@@ -1,0 +1,127 @@
+.product-details {
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+}
+
+.product-details__back {
+  align-self: flex-start;
+  padding: 0.4rem 0.85rem;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  background: var(--surface);
+  color: var(--text);
+  cursor: pointer;
+}
+
+.product-details__back:hover {
+  border-color: var(--accent);
+}
+
+.product-details__body {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 2rem;
+  padding: 1.5rem;
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  background: var(--surface);
+}
+
+.product-details__info {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.product-details__name {
+  margin: 0;
+  font-size: 1.6rem;
+  line-height: 1.25;
+}
+
+.product-details__category {
+  font-size: 0.8rem;
+  text-transform: uppercase;
+  letter-spacing: 0.03em;
+  color: var(--text-muted);
+}
+
+.product-details__rating {
+  display: flex;
+  align-items: center;
+  gap: 0.35rem;
+  color: #d97706;
+}
+
+.product-details__rating-value {
+  font-size: 0.85rem;
+  color: var(--text-muted);
+}
+
+.product-details__description {
+  margin: 0.5rem 0;
+  color: var(--text);
+}
+
+.product-details__price {
+  font-size: 1.5rem;
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+}
+
+.product-details__stock {
+  font-size: 0.85rem;
+  color: var(--text-muted);
+}
+
+.product-details__buy {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  align-self: start;
+  padding: 1rem;
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  background: var(--bg);
+}
+
+.product-details__qty-label {
+  font-size: 0.8rem;
+  color: var(--text-muted);
+}
+
+.product-details__qty {
+  padding: 0.5rem 0.75rem;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  background: var(--surface);
+}
+
+.product-details__add {
+  padding: 0.6rem 1rem;
+  border: none;
+  border-radius: 8px;
+  background: var(--accent);
+  color: var(--accent-contrast);
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.product-details__add:disabled {
+  opacity: 0.45;
+  cursor: not-allowed;
+}
+
+.product-details__added {
+  margin: 0;
+  font-size: 0.85rem;
+  color: var(--success);
+  font-weight: 600;
+}
+
+@media (max-width: 44rem) {
+  .product-details__body {
+    grid-template-columns: 1fr;
+  }
+}

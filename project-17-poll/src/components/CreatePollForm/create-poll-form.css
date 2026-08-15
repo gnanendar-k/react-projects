@@ -1,0 +1,147 @@
+.poll-form-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 50;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  padding: 6vh 1rem;
+  background: rgb(0 0 0 / 0.45);
+  overflow-y: auto;
+}
+
+.poll-form {
+  width: min(32rem, 100%);
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  padding: 1.4rem;
+  border-radius: 14px;
+  background: var(--surface);
+  box-shadow: 0 20px 60px rgb(0 0 0 / 0.3);
+}
+
+.poll-form__title {
+  margin: 0;
+  font-size: 1.2rem;
+}
+
+.poll-form__field {
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+}
+
+.poll-form__label {
+  color: var(--text-muted);
+  font-size: 0.72rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+
+.poll-form__input {
+  padding: 0.5rem 0.75rem;
+  border: 1px solid var(--border);
+  border-radius: 9px;
+  background: var(--bg);
+  color: var(--text);
+  font: inherit;
+  font-size: 0.9rem;
+}
+
+.poll-form__input:focus {
+  outline: 2px solid var(--accent);
+  outline-offset: 1px;
+  border-color: transparent;
+}
+
+.poll-form__option-row {
+  display: flex;
+  gap: 0.45rem;
+}
+
+.poll-form__option-row .poll-form__input {
+  flex: 1;
+}
+
+.poll-form__remove {
+  flex: none;
+  width: 2.2rem;
+  border: 1px solid var(--border);
+  border-radius: 9px;
+  background: transparent;
+  color: var(--text-muted);
+  cursor: pointer;
+}
+
+.poll-form__remove:hover:not(:disabled) {
+  border-color: var(--danger);
+  color: var(--danger);
+}
+
+.poll-form__remove:disabled {
+  opacity: 0.35;
+  cursor: default;
+}
+
+.poll-form__add {
+  align-self: flex-start;
+  padding: 0.3rem 0.8rem;
+  border: 1px dashed var(--border);
+  border-radius: 9px;
+  background: transparent;
+  color: var(--text-muted);
+  font: inherit;
+  font-size: 0.82rem;
+  cursor: pointer;
+}
+
+.poll-form__add:hover:not(:disabled) {
+  border-color: var(--accent);
+  color: var(--accent);
+}
+
+.poll-form__add:disabled {
+  opacity: 0.5;
+  cursor: default;
+}
+
+.poll-form__error {
+  color: var(--danger);
+  font-size: 0.8rem;
+  font-weight: 700;
+}
+
+.poll-form__actions {
+  display: flex;
+  gap: 0.6rem;
+  justify-content: flex-end;
+}
+
+.poll-form__cancel {
+  padding: 0.5rem 1.2rem;
+  border: 1px solid var(--border);
+  border-radius: 9px;
+  background: transparent;
+  color: var(--text);
+  font: inherit;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.poll-form__create {
+  padding: 0.5rem 1.2rem;
+  border: none;
+  border-radius: 9px;
+  background: var(--accent);
+  color: var(--accent-contrast);
+  font: inherit;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.poll-form__create:hover,
+.poll-form__cancel:hover {
+  opacity: 0.9;
+}

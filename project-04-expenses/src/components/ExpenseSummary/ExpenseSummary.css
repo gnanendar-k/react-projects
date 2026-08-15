@@ -1,0 +1,102 @@
+.expense-summary {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1rem;
+  padding: 1rem;
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  background: var(--surface);
+}
+
+.expense-summary__total {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+}
+
+.expense-summary__month {
+  font-size: 0.8rem;
+  text-transform: uppercase;
+  letter-spacing: 0.03em;
+  color: var(--text-muted);
+}
+
+.expense-summary__amount {
+  font-size: 1.75rem;
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+}
+
+.expense-summary__count {
+  font-size: 0.85rem;
+  color: var(--text-muted);
+}
+
+.expense-summary__categories {
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.expense-summary__category {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-size: 0.9rem;
+}
+
+.expense-summary__category-label {
+  flex: 1;
+}
+
+.expense-summary__category-amount {
+  font-variant-numeric: tabular-nums;
+}
+
+.expense-summary__none {
+  color: var(--text-muted);
+  font-size: 0.9rem;
+}
+
+.expense-summary__dot {
+  width: 0.55rem;
+  height: 0.55rem;
+  border-radius: 50%;
+}
+
+.expense-summary__dot--food {
+  background: #16a34a;
+}
+
+.expense-summary__dot--transport {
+  background: #2563eb;
+}
+
+.expense-summary__dot--housing {
+  background: #7c3aed;
+}
+
+.expense-summary__dot--utilities {
+  background: #d97706;
+}
+
+.expense-summary__dot--entertainment {
+  background: #db2777;
+}
+
+.expense-summary__dot--health {
+  background: #0d9488;
+}
+
+.expense-summary__dot--other {
+  background: #64748b;
+}
+
+@media (max-width: 42rem) {
+  .expense-summary {
+    grid-template-columns: 1fr;
+  }
+}

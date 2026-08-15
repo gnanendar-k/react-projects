@@ -1,0 +1,63 @@
+.app {
+  display: flex;
+  flex-direction: column;
+  height: 100svh;
+}
+
+.app__header {
+  flex: none;
+  display: flex;
+  align-items: center;
+  gap: 1.5rem;
+  padding: 0.7rem 1.25rem;
+  border-bottom: 1px solid var(--border);
+  background: var(--surface);
+}
+
+.app__brand {
+  flex: none;
+  font-weight: 800;
+  font-size: 1.05rem;
+  color: var(--accent);
+}
+
+.app__header .add-task {
+  flex: 1;
+  max-width: 26rem;
+  margin-left: auto;
+}
+
+.app__main {
+  flex: 1;
+  min-height: 0;
+  display: grid;
+  grid-template-columns: 20rem 1fr;
+  gap: 1.25rem;
+  padding: 1.25rem;
+  overflow-y: auto;
+}
+
+.app__aside {
+  align-self: start;
+  position: sticky;
+  top: 0;
+}
+
+.app__list {
+  min-width: 0;
+}
+
+.app__list-title {
+  margin: 0 0 0.75rem;
+  font-size: 0.95rem;
+}
+
+@media (max-width: 52rem) {
+  .app__main {
+    grid-template-columns: 1fr;
+  }
+
+  .app__aside {
+    position: static;
+  }
+}

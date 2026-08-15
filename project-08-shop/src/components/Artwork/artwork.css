@@ -1,0 +1,24 @@
+.artwork {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  aspect-ratio: 4 / 5;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.artwork--small {
+  font-size: 2.5rem;
+}
+
+.artwork--large {
+  font-size: 5rem;
+}
+
+.artwork__initial {
+  color: rgb(255 255 255 / 0.9);
+  font-weight: 800;
+  text-shadow: 0 2px 12px rgb(0 0 0 / 0.25);
+  user-select: none;
+}

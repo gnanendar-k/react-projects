@@ -1,0 +1,8 @@
+.expense-app {
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+  width: min(40rem, 94vw);
+  margin: 0 auto;
+  padding: 2rem 1.5rem;
+}

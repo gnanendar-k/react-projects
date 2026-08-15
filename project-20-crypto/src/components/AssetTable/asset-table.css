@@ -1,0 +1,126 @@
+.asset-table {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.asset-table__search {
+  width: 100%;
+  max-width: 18rem;
+  padding: 0.45rem 0.8rem;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  background: var(--bg);
+  color: var(--text);
+  font: inherit;
+  font-size: 0.85rem;
+}
+
+.asset-table__search:focus {
+  outline: 2px solid var(--accent);
+  outline-offset: 1px;
+}
+
+.asset-table__scroller {
+  overflow-x: auto;
+}
+
+.asset-table__grid {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.85rem;
+  min-width: 42rem;
+}
+
+.asset-table__grid th {
+  padding: 0.45rem 0.6rem;
+  color: var(--text-muted);
+  font-size: 0.72rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  text-align: left;
+  border-bottom: 1px solid var(--border);
+}
+
+.asset-table__grid td {
+  padding: 0.5rem 0.6rem;
+  border-bottom: 1px solid var(--border);
+  font-variant-numeric: tabular-nums;
+}
+
+.asset-table__row {
+  cursor: pointer;
+}
+
+.asset-table__row:hover {
+  background: color-mix(in srgb, var(--accent) 6%, transparent);
+}
+
+.asset-table__row--selected {
+  background: color-mix(in srgb, var(--accent) 12%, transparent);
+}
+
+.asset-table__rank {
+  width: 2.5rem;
+  color: var(--text-muted);
+}
+
+.asset-table__num {
+  text-align: right;
+}
+
+.asset-table__name {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  min-width: 13rem;
+}
+
+.asset-table__icon {
+  border-radius: 50%;
+}
+
+.asset-table__symbol {
+  font-weight: 800;
+}
+
+.asset-table__full-name {
+  color: var(--text-muted);
+  font-size: 0.78rem;
+}
+
+.asset-table__volume {
+  color: var(--text-muted);
+}
+
+.asset-table__cell--up {
+  color: #16a34a;
+}
+
+.asset-table__cell--down {
+  color: var(--danger);
+}
+
+.asset-table__cell--muted {
+  color: var(--text-muted);
+}
+
+.asset-table__sort {
+  padding: 0;
+  border: none;
+  background: transparent;
+  color: inherit;
+  font: inherit;
+  font-size: inherit;
+  font-weight: 700;
+  text-transform: inherit;
+  letter-spacing: inherit;
+  cursor: pointer;
+}
+
+.asset-table__empty {
+  color: var(--text-muted);
+  text-align: center;
+  padding: 1.5rem;
+}

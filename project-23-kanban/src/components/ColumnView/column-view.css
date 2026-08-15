@@ -1,0 +1,104 @@
+.column {
+  flex: 0 0 18rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.6rem;
+  min-width: 0;
+}
+
+.column__header {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0 0.25rem;
+}
+
+.column__dot {
+  width: 0.7rem;
+  height: 0.7rem;
+  border-radius: 50%;
+  background: var(--column-color);
+}
+
+.column__title {
+  margin: 0;
+  font-size: 0.85rem;
+  font-weight: 800;
+  letter-spacing: 0.01em;
+}
+
+.column__count {
+  margin-left: auto;
+  min-width: 1.4rem;
+  padding: 0.05rem 0.45rem;
+  border-radius: 999px;
+  background: color-mix(in srgb, var(--column-color) 16%, transparent);
+  color: var(--column-color);
+  font-size: 0.72rem;
+  font-weight: 800;
+  text-align: center;
+}
+
+.column__body {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  min-height: 6rem;
+  padding: 0.6rem;
+  border-radius: 12px;
+  border: 1px solid var(--border);
+  background: color-mix(in srgb, var(--bg) 55%, var(--surface));
+  overflow-y: auto;
+  max-height: calc(100svh - 16rem);
+}
+
+.column__body--over {
+  border-color: var(--column-color);
+  background: color-mix(in srgb, var(--column-color) 7%, var(--surface));
+}
+
+.column__slot {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.column__indicator {
+  height: 0.35rem;
+  border-radius: 4px;
+  flex: none;
+  transition: height 0.12s ease;
+}
+
+.column__indicator--active {
+  height: 0.85rem;
+  background: var(--column-color);
+  opacity: 0.55;
+}
+
+.column__empty {
+  padding: 1.25rem 0.5rem;
+  color: var(--text-muted);
+  font-size: 0.75rem;
+  text-align: center;
+  border: 1px dashed var(--border);
+  border-radius: 8px;
+}
+
+.column__add {
+  align-self: flex-start;
+  padding: 0.4rem 0.9rem;
+  border: none;
+  border-radius: 8px;
+  background: transparent;
+  color: var(--text-muted);
+  font: inherit;
+  font-size: 0.8rem;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.column__add:hover {
+  background: color-mix(in srgb, var(--column-color) 10%, transparent);
+  color: var(--column-color);
+}

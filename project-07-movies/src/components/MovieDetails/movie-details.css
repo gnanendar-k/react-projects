@@ -1,0 +1,110 @@
+.movie-details {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.movie-details__back {
+  align-self: flex-start;
+  padding: 0.4rem 0.8rem;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  background: transparent;
+  color: var(--text);
+  font-size: 0.85rem;
+  cursor: pointer;
+}
+
+.movie-details__back:hover {
+  border-color: var(--accent);
+  color: var(--accent);
+}
+
+.movie-details__body {
+  display: grid;
+  grid-template-columns: minmax(10rem, 14rem) 1fr;
+  gap: 1.5rem;
+  padding: 1.25rem;
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  background: var(--surface);
+}
+
+.movie-details__art {
+  width: 100%;
+  border-radius: 8px;
+  aspect-ratio: 2 / 3;
+  object-fit: cover;
+}
+
+.movie-details__art--missing {
+  background: color-mix(in srgb, var(--border) 40%, transparent);
+}
+
+.movie-details__title {
+  margin: 0 0 0.25rem;
+  font-size: 1.4rem;
+}
+
+.movie-details__meta {
+  margin: 0 0 1rem;
+  color: var(--text-muted);
+  font-size: 0.85rem;
+}
+
+.movie-details__description {
+  margin: 0 0 1.25rem;
+  line-height: 1.55;
+  font-size: 0.92rem;
+}
+
+.movie-details__actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.movie-details__price {
+  font-weight: 700;
+  font-size: 1.05rem;
+}
+
+.movie-details__preview {
+  padding: 0.55rem 1rem;
+  border-radius: 8px;
+  background: var(--accent);
+  color: var(--accent-contrast);
+  font-weight: 600;
+  font-size: 0.85rem;
+  text-decoration: none;
+}
+
+.movie-details__preview:hover {
+  opacity: 0.9;
+}
+
+.movie-details__favorite {
+  padding: 0.55rem 1rem;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  background: transparent;
+  color: var(--text);
+  font-size: 0.85rem;
+  cursor: pointer;
+}
+
+.movie-details__favorite--active {
+  border-color: var(--danger);
+  color: var(--danger);
+}
+
+@media (max-width: 40rem) {
+  .movie-details__body {
+    grid-template-columns: 1fr;
+  }
+
+  .movie-details__art {
+    max-width: 14rem;
+  }
+}

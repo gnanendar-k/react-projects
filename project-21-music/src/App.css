@@ -1,0 +1,38 @@
+.app {
+  min-height: 100svh;
+  display: flex;
+  flex-direction: column;
+}
+
+.app__body {
+  flex: 1;
+  display: grid;
+  grid-template-columns: 14rem minmax(0, 1fr);
+  min-height: 0;
+  overflow: hidden;
+}
+
+.app__content {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  padding: 1.25rem 1.5rem;
+  min-width: 0;
+  overflow-y: auto;
+}
+
+.app__heading {
+  margin: 0;
+  font-size: 1.15rem;
+}
+
+@media (max-width: 44rem) {
+  .app__body {
+    grid-template-columns: 1fr;
+    overflow: visible;
+  }
+
+  .app__content {
+    overflow: visible;
+  }
+}

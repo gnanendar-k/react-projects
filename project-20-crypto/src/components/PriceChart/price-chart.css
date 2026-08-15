@@ -1,0 +1,137 @@
+.price-chart {
+  display: flex;
+  flex-direction: column;
+  gap: 0.9rem;
+  padding: 1rem 1.1rem;
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  background: var(--surface);
+}
+
+.price-chart__header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+
+.price-chart__headline {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.price-chart__icon {
+  border-radius: 50%;
+}
+
+.price-chart__title {
+  margin: 0;
+  font-size: 1.05rem;
+}
+
+.price-chart__symbol {
+  color: var(--text-muted);
+  font-size: 0.8rem;
+  font-weight: 700;
+  text-transform: uppercase;
+}
+
+.price-chart__price-line {
+  display: flex;
+  align-items: baseline;
+  gap: 0.6rem;
+  margin-top: 0.25rem;
+}
+
+.price-chart__price {
+  font-size: 1.4rem;
+  font-weight: 800;
+  font-variant-numeric: tabular-nums;
+}
+
+.price-chart__change {
+  font-size: 0.9rem;
+  font-weight: 800;
+  font-variant-numeric: tabular-nums;
+}
+
+.price-chart__range-label {
+  color: var(--text-muted);
+  font-size: 0.75rem;
+}
+
+.price-chart__ranges {
+  display: flex;
+  gap: 0.25rem;
+  padding: 0.25rem;
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  background: var(--bg);
+}
+
+.price-chart__range {
+  padding: 0.3rem 0.7rem;
+  border: none;
+  border-radius: 7px;
+  background: transparent;
+  color: var(--text-muted);
+  font: inherit;
+  font-size: 0.78rem;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.price-chart__range:hover {
+  color: var(--text);
+}
+
+.price-chart__range--active {
+  background: var(--accent);
+  color: var(--accent-contrast);
+}
+
+.price-chart__range--active:hover {
+  color: var(--accent-contrast);
+}
+
+.price-chart__status {
+  margin: 1.5rem 0;
+  color: var(--text-muted);
+  text-align: center;
+}
+
+.price-chart__status--error {
+  color: var(--danger);
+}
+
+.price-chart__stats {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 0.75rem;
+  margin: 0;
+  padding-top: 0.75rem;
+  border-top: 1px solid var(--border);
+}
+
+.price-chart__stats dt {
+  color: var(--text-muted);
+  font-size: 0.68rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+
+.price-chart__stats dd {
+  margin: 0.15rem 0 0;
+  font-size: 0.85rem;
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+}
+
+@media (max-width: 44rem) {
+  .price-chart__stats {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}

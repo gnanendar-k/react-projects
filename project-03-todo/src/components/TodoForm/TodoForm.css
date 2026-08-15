@@ -1,0 +1,66 @@
+.todo-form {
+  display: grid;
+  grid-template-columns: 1fr auto auto auto;
+  gap: 0.5rem;
+  align-items: end;
+  padding: 1rem;
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  background: var(--surface);
+}
+
+.todo-form__text {
+  padding: 0.5rem 0.75rem;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  background: var(--bg);
+}
+
+.todo-form__text:focus {
+  outline: 2px solid var(--accent);
+  outline-offset: 1px;
+}
+
+.todo-form__field {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+}
+
+.todo-form__label {
+  font-size: 0.75rem;
+  color: var(--text-muted);
+}
+
+.todo-form__field select,
+.todo-form__field input {
+  padding: 0.45rem 0.6rem;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  background: var(--bg);
+}
+
+.todo-form__submit {
+  padding: 0.5rem 1rem;
+  border: none;
+  border-radius: 8px;
+  background: var(--accent);
+  color: var(--accent-contrast);
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.todo-form__submit:disabled {
+  opacity: 0.45;
+  cursor: not-allowed;
+}
+
+@media (max-width: 40rem) {
+  .todo-form {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .todo-form__text {
+    grid-column: 1 / -1;
+  }
+}

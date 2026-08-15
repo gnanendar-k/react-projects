@@ -1,0 +1,74 @@
+.layout {
+  display: flex;
+  flex-direction: column;
+  min-height: 100svh;
+}
+
+.layout__header {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0.9rem 1.5rem;
+  border-bottom: 1px solid var(--border);
+  background: color-mix(in srgb, var(--surface) 92%, transparent);
+  backdrop-filter: blur(6px);
+}
+
+.layout__brand {
+  font-size: 1.25rem;
+  font-weight: 800;
+  color: var(--accent);
+  text-decoration: none;
+}
+
+/* Thin top bar that animates while a navigation is pending. */
+.layout__bar {
+  position: sticky;
+  top: 0;
+  z-index: 20;
+  height: 3px;
+  background: var(--accent);
+  width: 0;
+  opacity: 0;
+  transition: width 300ms ease, opacity 200ms ease;
+}
+
+.layout__bar--active {
+  width: 40%;
+  opacity: 1;
+  animation: layout-bar 1.2s ease-in-out infinite;
+}
+
+@keyframes layout-bar {
+  0% {
+    width: 10%;
+  }
+  50% {
+    width: 70%;
+  }
+  100% {
+    width: 10%;
+  }
+}
+
+.layout__main {
+  flex: 1;
+  width: min(52rem, 94vw);
+  margin: 0 auto;
+  padding: 1.5rem 0 3rem;
+}
+
+.layout__footer {
+  padding: 1rem;
+  border-top: 1px solid var(--border);
+  text-align: center;
+  color: var(--text-muted);
+  font-size: 0.8rem;
+}
+
+.layout__footer p {
+  margin: 0;
+}

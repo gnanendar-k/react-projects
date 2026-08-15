@@ -1,0 +1,105 @@
+.expense-list {
+  overflow-x: auto;
+}
+
+.expense-list__empty {
+  margin: 0;
+  padding: 2rem;
+  color: var(--text-muted);
+  text-align: center;
+}
+
+.expense-list__table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.9rem;
+}
+
+.expense-list__table th {
+  padding: 0.55rem 0.9rem;
+  border-bottom: 1px solid var(--border);
+  color: var(--text-muted);
+  font-size: 0.75rem;
+  font-weight: 700;
+  text-align: left;
+  text-transform: uppercase;
+  letter-spacing: 0.03em;
+  white-space: nowrap;
+}
+
+.expense-list__table td {
+  padding: 0.6rem 0.9rem;
+  border-bottom: 1px solid var(--border);
+  vertical-align: middle;
+}
+
+.expense-list__table tbody tr:hover {
+  background: color-mix(in srgb, var(--accent) 5%, transparent);
+}
+
+.expense-list__row--editing {
+  background: color-mix(in srgb, var(--accent) 10%, transparent) !important;
+}
+
+.expense-list__date {
+  color: var(--text-muted);
+  white-space: nowrap;
+}
+
+.expense-list__description {
+  max-width: 16rem;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.expense-list__chip {
+  display: inline-block;
+  padding: 0.15rem 0.55rem;
+  border: 1px solid;
+  border-radius: 999px;
+  font-size: 0.75rem;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.expense-list__amount {
+  text-align: right;
+  white-space: nowrap;
+}
+
+.expense-list__amount--value {
+  font-variant-numeric: tabular-nums;
+}
+
+.expense-list__amount--total {
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+}
+
+.expense-list__actions {
+  text-align: right;
+  white-space: nowrap;
+}
+
+.expense-list__action {
+  margin-left: 0.35rem;
+  padding: 0.25rem 0.6rem;
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  background: transparent;
+  color: var(--text-muted);
+  font: inherit;
+  font-size: 0.78rem;
+  cursor: pointer;
+}
+
+.expense-list__action:hover {
+  border-color: var(--accent);
+  color: var(--accent);
+}
+
+.expense-list__action--delete:hover {
+  border-color: var(--danger);
+  color: var(--danger);
+}

@@ -1,0 +1,29 @@
+.monthly-bars svg {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.monthly-bars__bar {
+  fill: color-mix(in srgb, var(--accent) 45%, transparent);
+  cursor: pointer;
+}
+
+.monthly-bars__bar:hover {
+  fill: var(--accent);
+}
+
+.monthly-bars__bar--active {
+  fill: var(--accent);
+}
+
+.monthly-bars text {
+  fill: var(--text-muted);
+  font-size: 10px;
+}
+
+.monthly-bars__hint {
+  margin: 0.5rem 0 0;
+  color: var(--text-muted);
+  font-size: 0.75rem;
+}

@@ -1,0 +1,89 @@
+.counter {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+  width: min(24rem, 90vw);
+  padding: 2rem;
+  border: 1px solid #2a2f36;
+  border-radius: 12px;
+  background: #1a1f26;
+}
+
+.counter-display__range {
+  font-size: 0.85rem;
+  color: #8b949e;
+}
+
+.counter-display__value {
+  font-size: 4rem;
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+  line-height: 1;
+}
+
+.counter-display__hint {
+  margin: 0.5rem 0 0;
+  font-size: 0.85rem;
+  color: #e3b341;
+}
+
+.counter-controls {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.counter-controls__row {
+  display: flex;
+  justify-content: center;
+  gap: 0.75rem;
+}
+
+.counter-controls button {
+  min-width: 3.5rem;
+  padding: 0.5rem 1rem;
+  border: 1px solid #2a2f36;
+  border-radius: 8px;
+  background: #232a33;
+  color: #e6e8eb;
+  cursor: pointer;
+  transition:
+    background 120ms ease,
+    border-color 120ms ease;
+}
+
+.counter-controls button:hover:not(:disabled) {
+  background: #2e3640;
+  border-color: #3a4350;
+}
+
+.counter-controls button:disabled {
+  opacity: 0.4;
+  cursor: not-allowed;
+}
+
+.counter-history__title {
+  margin: 0 0 0.5rem;
+  font-size: 0.9rem;
+  color: #8b949e;
+}
+
+.counter-history__empty {
+  margin: 0;
+  font-size: 0.9rem;
+  color: #5c6672;
+}
+
+.counter-history__list {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  font-variant-numeric: tabular-nums;
+}
+
+.counter-history__entry {
+  color: #c9cdd3;
+}

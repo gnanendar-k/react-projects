@@ -1,0 +1,44 @@
+.app {
+  min-height: 100svh;
+  display: flex;
+  flex-direction: column;
+}
+
+.app__header {
+  flex: none;
+  display: flex;
+  align-items: baseline;
+  gap: 1rem;
+  padding: 0.8rem 1.25rem;
+  border-bottom: 1px solid var(--border);
+  background: var(--surface);
+}
+
+.app__brand {
+  font-weight: 800;
+  font-size: 1.05rem;
+  color: var(--accent);
+}
+
+.app__count {
+  color: var(--text-muted);
+  font-size: 0.85rem;
+}
+
+.app__body {
+  flex: 1;
+  display: grid;
+  grid-template-columns: 17rem 1fr;
+  gap: 1.5rem;
+  padding: 1.25rem;
+}
+
+.app__main {
+  min-width: 0;
+}
+
+@media (max-width: 48rem) {
+  .app__body {
+    grid-template-columns: 1fr;
+  }
+}

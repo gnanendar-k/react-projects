@@ -1,0 +1,133 @@
+.recipe-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(15rem, 1fr));
+  gap: 1rem;
+}
+
+.recipe-grid__empty {
+  margin: 3rem 0;
+  color: var(--text-muted);
+  text-align: center;
+}
+
+.recipe-card {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  padding: 1rem;
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  background: var(--surface);
+  color: inherit;
+  font: inherit;
+  text-align: left;
+  cursor: pointer;
+}
+
+.recipe-card:hover {
+  border-color: var(--accent);
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgb(0 0 0 / 0.08);
+}
+
+.recipe-card__top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.recipe-card__badge {
+  padding: 0.15rem 0.55rem;
+  border-radius: 999px;
+  font-size: 0.72rem;
+  font-weight: 700;
+}
+
+.recipe-card__badge--breakfast {
+  background: #fef3c7;
+  color: #92400e;
+}
+
+.recipe-card__badge--lunch {
+  background: #dcfce7;
+  color: #166534;
+}
+
+.recipe-card__badge--dinner {
+  background: #fee2e2;
+  color: #991b1b;
+}
+
+.recipe-card__badge--dessert {
+  background: #fce7f3;
+  color: #9d174d;
+}
+
+.recipe-card__badge--snack {
+  background: #e0e7ff;
+  color: #3730a3;
+}
+
+.recipe-card__badge--drink {
+  background: #cffafe;
+  color: #155e75;
+}
+
+.recipe-card__difficulty {
+  font-size: 0.72rem;
+  color: var(--text-muted);
+}
+
+.recipe-card__name {
+  margin: 0;
+  font-size: 1rem;
+}
+
+.recipe-card__description {
+  margin: 0;
+  color: var(--text-muted);
+  font-size: 0.85rem;
+  line-height: 1.45;
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+.recipe-card__meta {
+  margin-top: auto;
+  display: flex;
+  gap: 0.6rem;
+  flex-wrap: wrap;
+  color: var(--text-muted);
+  font-size: 0.75rem;
+  border-top: 1px solid var(--border);
+  padding-top: 0.6rem;
+}
+
+@media (prefers-color-scheme: dark) {
+  .recipe-card__badge--breakfast {
+    background: rgb(253 230 138 / 0.16);
+    color: #fcd34d;
+  }
+  .recipe-card__badge--lunch {
+    background: rgb(134 239 172 / 0.16);
+    color: #4ade80;
+  }
+  .recipe-card__badge--dinner {
+    background: rgb(252 165 165 / 0.16);
+    color: #f87171;
+  }
+  .recipe-card__badge--dessert {
+    background: rgb(240 171 252 / 0.16);
+    color: #f0abfc;
+  }
+  .recipe-card__badge--snack {
+    background: rgb(165 180 252 / 0.16);
+    color: #a5b4fc;
+  }
+  .recipe-card__badge--drink {
+    background: rgb(103 232 249 / 0.16);
+    color: #67e8f9;
+  }
+}

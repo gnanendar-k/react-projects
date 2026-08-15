@@ -1,0 +1,33 @@
+.range-filter {
+  display: flex;
+  gap: 0.25rem;
+  padding: 0.25rem;
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  background: var(--bg);
+}
+
+.range-filter__button {
+  padding: 0.35rem 0.8rem;
+  border: none;
+  border-radius: 7px;
+  background: transparent;
+  color: var(--text-muted);
+  font: inherit;
+  font-size: 0.8rem;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.range-filter__button:hover {
+  color: var(--text);
+}
+
+.range-filter__button--active {
+  background: var(--accent);
+  color: var(--accent-contrast);
+}
+
+.range-filter__button--active:hover {
+  color: var(--accent-contrast);
+}

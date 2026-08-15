@@ -1,0 +1,14 @@
+.app {
+  min-height: 100vh;
+  background: var(--bg);
+  color: var(--text);
+}
+
+.app__content {
+  display: flex;
+  flex-direction: column;
+  gap: 3rem;
+  max-width: 56rem;
+  margin: 0 auto;
+  padding: 3rem 2rem 4rem;
+}

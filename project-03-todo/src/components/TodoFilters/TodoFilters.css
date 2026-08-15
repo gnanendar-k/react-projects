@@ -1,0 +1,43 @@
+.todo-filters {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.todo-filters__buttons {
+  display: flex;
+  gap: 0.25rem;
+}
+
+.todo-filters__button {
+  padding: 0.4rem 0.85rem;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  background: var(--surface);
+  color: var(--text-muted);
+  cursor: pointer;
+}
+
+.todo-filters__button:hover {
+  border-color: var(--accent);
+}
+
+.todo-filters__button--active {
+  border-color: var(--accent);
+  background: var(--accent);
+  color: var(--accent-contrast);
+}
+
+.todo-filters__search {
+  padding: 0.4rem 0.75rem;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  background: var(--surface);
+}
+
+.todo-filters__search:focus {
+  outline: 2px solid var(--accent);
+  outline-offset: 1px;
+}

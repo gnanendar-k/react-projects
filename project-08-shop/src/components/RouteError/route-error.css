@@ -1,0 +1,29 @@
+.route-error {
+  max-width: 26rem;
+  margin: 15vh auto;
+  padding: 2rem;
+  border: 1px solid var(--danger);
+  border-radius: 14px;
+  background: var(--surface);
+  text-align: center;
+}
+
+.route-error__title {
+  margin: 0 0 0.5rem;
+  font-size: 1.3rem;
+}
+
+.route-error__message {
+  margin: 0 0 1.25rem;
+  color: var(--danger);
+}
+
+.route-error__home {
+  display: inline-block;
+  padding: 0.6rem 1.2rem;
+  border-radius: 10px;
+  background: var(--accent);
+  color: var(--accent-contrast);
+  font-weight: 700;
+  text-decoration: none;
+}

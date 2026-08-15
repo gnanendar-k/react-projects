@@ -1,0 +1,43 @@
+.home-page__hero {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.75rem;
+  padding: 3rem 1.5rem;
+  margin-bottom: 2rem;
+  border-radius: 16px;
+  background: linear-gradient(135deg, hsl(265 70% 55%), hsl(320 75% 45%));
+  color: #fff;
+  text-align: center;
+}
+
+.home-page__title {
+  margin: 0;
+  font-size: 1.9rem;
+  line-height: 1.2;
+}
+
+.home-page__subtitle {
+  margin: 0;
+  max-width: 32rem;
+  color: rgb(255 255 255 / 0.85);
+}
+
+.home-page__cta {
+  margin-top: 0.5rem;
+  padding: 0.6rem 1.3rem;
+  border-radius: 999px;
+  background: #fff;
+  color: hsl(265 70% 40%);
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.home-page__cta:hover {
+  opacity: 0.9;
+}
+
+.home-page__heading {
+  margin: 0 0 1rem;
+  font-size: 1.2rem;
+}

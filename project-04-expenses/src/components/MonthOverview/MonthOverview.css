@@ -1,0 +1,48 @@
+.month-overview {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.month-overview__title {
+  margin: 0;
+  font-size: 1rem;
+  color: var(--text-muted);
+}
+
+.month-overview__list {
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.month-overview__button {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+  padding: 0.6rem 0.9rem;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  background: var(--surface);
+  color: var(--text);
+  cursor: pointer;
+  font: inherit;
+}
+
+.month-overview__button:hover {
+  border-color: var(--accent);
+}
+
+.month-overview__button--selected {
+  border-color: var(--accent);
+  box-shadow: 0 0 0 1px var(--accent);
+}
+
+.month-overview__total {
+  font-weight: 600;
+  font-variant-numeric: tabular-nums;
+}

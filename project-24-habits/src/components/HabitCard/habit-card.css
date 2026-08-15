@@ -1,0 +1,125 @@
+.habit-card {
+  display: flex;
+  flex-direction: column;
+  gap: 0.7rem;
+  padding: 0.9rem;
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  background: var(--surface);
+}
+
+.habit-card__header {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.habit-card__dot {
+  flex: none;
+  width: 0.65rem;
+  height: 0.65rem;
+  border-radius: 50%;
+  background: var(--habit-color);
+}
+
+.habit-card__name {
+  margin: 0;
+  font-size: 0.92rem;
+}
+
+.habit-card__streak {
+  margin-left: auto;
+  padding: 0.1rem 0.55rem;
+  border-radius: 999px;
+  background: color-mix(in srgb, var(--habit-color) 14%, transparent);
+  color: var(--habit-color);
+  font-size: 0.7rem;
+  font-weight: 800;
+  white-space: nowrap;
+}
+
+.habit-card__edit {
+  flex: none;
+  border: none;
+  background: transparent;
+  color: var(--text-muted);
+  font-size: 0.85rem;
+  cursor: pointer;
+  padding: 0.1rem;
+}
+
+.habit-card__edit:hover {
+  color: var(--text);
+}
+
+.habit-card__week {
+  display: flex;
+  gap: 0.3rem;
+}
+
+.habit-card__day {
+  flex: 1;
+  height: 0.85rem;
+  border-radius: 5px;
+  background: var(--cell-empty);
+}
+
+.habit-card__day--done {
+  background: var(--habit-color);
+}
+
+.habit-card__stats {
+  display: flex;
+  gap: 0.5rem;
+}
+
+.habit-card__stat {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.05rem;
+  padding: 0.35rem 0;
+  border-radius: 10px;
+  background: var(--bg);
+}
+
+.habit-card__stat-value {
+  font-size: 0.95rem;
+  font-weight: 800;
+  font-variant-numeric: tabular-nums;
+}
+
+.habit-card__stat-label {
+  color: var(--text-muted);
+  font-size: 0.66rem;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+
+.habit-card__toggle {
+  width: 100%;
+  padding: 0.5rem 0.75rem;
+  border: 1px solid var(--habit-color);
+  border-radius: 10px;
+  background: transparent;
+  color: var(--habit-color);
+  font: inherit;
+  font-size: 0.82rem;
+  font-weight: 800;
+  cursor: pointer;
+}
+
+.habit-card__toggle:hover {
+  background: color-mix(in srgb, var(--habit-color) 10%, transparent);
+}
+
+.habit-card__toggle--done {
+  background: var(--habit-color);
+  color: #ffffff;
+  border-color: var(--habit-color);
+}
+
+.habit-card__toggle--done:hover {
+  background: var(--habit-color);
+}

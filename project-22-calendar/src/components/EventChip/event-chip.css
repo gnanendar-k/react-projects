@@ -1,0 +1,47 @@
+.event-chip {
+  display: flex;
+  align-items: center;
+  gap: 0.35rem;
+  width: 100%;
+  padding: 0.15rem 0.4rem;
+  border: none;
+  border-radius: 5px;
+  background: color-mix(in srgb, var(--event-color) 16%, transparent);
+  color: var(--event-color);
+  font: inherit;
+  font-size: 0.72rem;
+  font-weight: 700;
+  text-align: left;
+  cursor: pointer;
+  overflow: hidden;
+  white-space: nowrap;
+}
+
+.event-chip:hover {
+  filter: brightness(1.05);
+}
+
+.event-chip--all-day {
+  background: var(--event-color);
+  color: #fff;
+  margin-bottom: 0.15rem;
+}
+
+.event-chip__time {
+  flex: none;
+  font-variant-numeric: tabular-nums;
+  opacity: 0.85;
+  font-size: 0.66rem;
+}
+
+.event-chip__title {
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.event-chip__recur {
+  margin-left: auto;
+  flex: none;
+  font-size: 0.68rem;
+  opacity: 0.8;
+}

@@ -1,0 +1,92 @@
+.category-donut {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  gap: 1.25rem;
+  align-items: center;
+}
+
+.category-donut__empty {
+  margin: 0;
+  color: var(--text-muted);
+  font-size: 0.9rem;
+}
+
+.category-donut__chart {
+  width: 10.5rem;
+  height: 10.5rem;
+}
+
+.category-donut__chart svg {
+  width: 100%;
+  height: 100%;
+  transform: rotate(-90deg);
+}
+
+.category-donut__track {
+  fill: none;
+  stroke: var(--border);
+  stroke-width: 14;
+}
+
+.category-donut__slice {
+  fill: none;
+  stroke-width: 14;
+}
+
+.category-donut__total,
+.category-donut__caption {
+  transform: rotate(90deg);
+  transform-origin: 60px 60px;
+}
+
+.category-donut__total {
+  fill: var(--text);
+  font-size: 11px;
+  font-weight: 700;
+}
+
+.category-donut__caption {
+  fill: var(--text-muted);
+  font-size: 7px;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+}
+
+.category-donut__legend {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 0.45rem;
+}
+
+.category-donut__legend-item {
+  display: grid;
+  grid-template-columns: auto 1fr auto auto;
+  gap: 0.5rem;
+  align-items: baseline;
+  font-size: 0.85rem;
+}
+
+.category-donut__swatch {
+  align-self: center;
+  width: 0.7rem;
+  height: 0.7rem;
+  border-radius: 3px;
+}
+
+.category-donut__legend-label {
+  font-weight: 600;
+}
+
+.category-donut__legend-amount {
+  font-variant-numeric: tabular-nums;
+}
+
+.category-donut__legend-share {
+  min-width: 2.6rem;
+  color: var(--text-muted);
+  font-size: 0.78rem;
+  text-align: right;
+}

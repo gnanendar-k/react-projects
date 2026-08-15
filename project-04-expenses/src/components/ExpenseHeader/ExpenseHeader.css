@@ -1,0 +1,17 @@
+.expense-header {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+}
+
+.expense-header__title {
+  margin: 0;
+  font-size: 1.5rem;
+  line-height: 1.2;
+}
+
+.expense-header__subtitle {
+  margin: 0;
+  font-size: 0.9rem;
+  color: var(--text-muted);
+}

@@ -1,0 +1,85 @@
+.timer {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1.25rem;
+  padding: 1.5rem;
+}
+
+.timer__ring {
+  --progress: 0deg;
+  width: 260px;
+  height: 260px;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  background: conic-gradient(var(--accent) var(--progress), var(--track) 0deg);
+  transition: background 0.4s linear;
+}
+
+.timer__ring--work {
+  --accent: var(--ring-work);
+}
+
+.timer__ring--short,
+.timer__ring--long {
+  --accent: var(--ring-break);
+}
+
+.timer__inner {
+  width: 236px;
+  height: 236px;
+  border-radius: 50%;
+  background: var(--surface);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 0.35rem;
+}
+
+.timer__label {
+  font-size: 0.85rem;
+  font-weight: 600;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+
+.timer__clock {
+  font-size: 3rem;
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+  color: var(--ring-work);
+}
+
+.timer__clock--short,
+.timer__clock--long {
+  color: var(--ring-break);
+}
+
+.timer__hint {
+  font-size: 0.8rem;
+  color: var(--muted);
+}
+
+.timer__dots {
+  display: flex;
+  gap: 0.5rem;
+}
+
+.timer__dot {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background: var(--track);
+}
+
+.timer__dot--done {
+  background: var(--ring-work);
+}
+
+.timer__controls {
+  display: flex;
+  gap: 0.6rem;
+}

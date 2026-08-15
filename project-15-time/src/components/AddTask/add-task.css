@@ -1,0 +1,43 @@
+.add-task {
+  display: flex;
+  gap: 0.5rem;
+}
+
+.add-task__input {
+  flex: 1;
+  min-width: 8rem;
+  padding: 0.55rem 0.8rem;
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  background: var(--bg);
+  color: var(--text);
+  font: inherit;
+  font-size: 0.9rem;
+}
+
+.add-task__input:focus {
+  outline: 2px solid var(--accent);
+  outline-offset: 1px;
+  border-color: transparent;
+}
+
+.add-task__button {
+  flex: none;
+  padding: 0.55rem 1.1rem;
+  border: none;
+  border-radius: 10px;
+  background: var(--accent);
+  color: var(--accent-contrast);
+  font-weight: 700;
+  font-size: 0.9rem;
+  cursor: pointer;
+}
+
+.add-task__button:disabled {
+  opacity: 0.5;
+  cursor: default;
+}
+
+.add-task__button:hover:not(:disabled) {
+  opacity: 0.9;
+}

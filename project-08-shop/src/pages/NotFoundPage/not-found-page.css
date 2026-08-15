@@ -1,0 +1,32 @@
+.not-found-page {
+  padding: 4rem 1rem;
+  text-align: center;
+}
+
+.not-found-page__code {
+  margin: 0;
+  color: var(--accent);
+  font-size: 4rem;
+  font-weight: 800;
+  line-height: 1;
+}
+
+.not-found-page__title {
+  margin: 0.5rem 0;
+  font-size: 1.5rem;
+}
+
+.not-found-page__text {
+  margin: 0 0 1.5rem;
+  color: var(--text-muted);
+}
+
+.not-found-page__home {
+  display: inline-block;
+  padding: 0.6rem 1.2rem;
+  border-radius: 10px;
+  background: var(--accent);
+  color: var(--accent-contrast);
+  font-weight: 700;
+  text-decoration: none;
+}
